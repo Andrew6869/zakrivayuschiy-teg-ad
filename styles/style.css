@@ -134,3 +134,8 @@
     text-shadow: none;
   }
 }
+.cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
