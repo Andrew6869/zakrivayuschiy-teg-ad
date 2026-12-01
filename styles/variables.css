@@ -1,3 +1,5 @@
+/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
 :root {
     --main-font: 'Inter', sans-serif;
     --accent-font: 'PressStart2P', fantasy;
@@ -12,6 +14,7 @@
     --heart-fill-color: #ff0000;
 
     --block-width: clamp(23.438rem, 16.285rem + 30.516vw, 43.75rem);
+
     --bg-gradient:
             repeating-linear-gradient(
                     to right,
@@ -28,5 +31,4 @@
                     #e7e7e7 0.01%,
                     #1a1a1a 100%
             );
-
 }
