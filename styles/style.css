@@ -110,3 +110,27 @@
   font-size: 14px;
   line-height: 90%;
 }
+.card__label {
+  position: absolute;
+  inset-block-start: 25px;
+  inset-inline-end: 25px;
+  z-index: 1;
+  font-family: var(--accent-font);
+  font-size: 14px;
+  line-height: normal;
+  opacity: 0.5;
+  mix-blend-mode: hard-light;
+  text-shadow:
+          -1px 0 var(--stroke-color),
+          0 1px var(--stroke-color),
+          1px 0 var(--stroke-color),
+          0 -1px var(--stroke-color);
+}
+
+@supports ((text-stroke: 1px #000) or (-webkit-text-stroke: 1px #000)) {
+  .card__label {
+    -webkit-text-stroke: 1px var(--stroke-color);
+    text-stroke: 1px var(--stroke-color);
+    text-shadow: none;
+  }
+}
