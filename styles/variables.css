@@ -1,1 +1,15 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+    --main-font: 'Inter', sans-serif;
+    --accent-font: 'PressStart2P', fantasy;
+    --main-font-weight: 400;
+    --title-font-weight: 700;
+
+    --bg-color: #ffffff;
+    --accent-color: #000000;
+    --button-text-color: #ffffff;
+    --stroke-color: #ffffff;
+    --heart-contour-color: #000000;
+    --heart-fill-color: #ff0000;
+
+    --block-width: clamp(23.438rem, 16.285rem + 30.516vw, 43.75rem);
+}
